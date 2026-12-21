@@ -1,19 +1,20 @@
 # Caesar Cipher in Java
 
-A simple yet powerful Caesar cipher tool for encrypting/decrypting messages. Features include:
-- Basic encryption/decryption with shift keys.
-- Brute-force cracking (tries all 26 shifts).
-- Frequency analysis to guess the key (assumes English text).
-- Command-line flags for quick use (e.g., `-e "text" 3`).
+A Caesar cipher tool for encrypting/decrypting messages, with brute-force cracking (all 26 shifts) and frequency analysis to guess the key (assumes English text).
 
 ## How to Run
-1. Compile: `javac CaesarCipher.java`
-2. Run: `java CaesarCipher` (interactive) or `java CaesarCipher -b "encrypted text"` (brute-force).
 
-## Example
-- Encrypt: `java CaesarCipher -e "Hello World" 3` → `Khoor Zruog`
+Requires JDK 17 or newer.
 
-Built with help from Grok (xAI) during a coding session. Feel free to fork and improve!
+```bash
+javac -d out src/CaesarCipher.java
+java -cp out CaesarCipher            # interactive
+java -cp out CaesarCipher -e "Hello World" 3   # encrypt -> Khoor Zruog
+java -cp out CaesarCipher -d "Khoor Zruog" 3   # decrypt
+java -cp out CaesarCipher -b "Khoor Zruog"     # brute-force all shifts
+java -cp out CaesarCipher -f "Khoor Zruog"     # frequency-analysis guess
+```
 
-## License
-MIT License (or whatever you prefer—keeps it open).
+## Author
+
+Mannat Singh — [GitHub](https://github.com/champagnepaaji) · [LinkedIn](https://www.linkedin.com/in/mannatsinghkohli/)
